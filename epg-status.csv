@@ -4,9 +4,7 @@ RedeTV.br@SD,Rede TV! SD (720p),SEM_EPG,,
 SBTNacional.br@SD,SBT Nacional (1080p),OK,EPG.pw Brasil,523298
 TVEBahia.br@HD,TVE Bahia (1080p),SEM_EPG,,
 MarkRoberTV.br,Mark Rober TV,SEM_EPG,,
-LoveNature.br,Love Nature,SEM_EPG,,
 PlusMaisUm.br@HD,+MaisUm (720p),SEM_EPG,,
-AELatinAmerica.us@Brazil,A&E Latin America Brazil (720p),SEM_EPG,,
 AdessoTV.br@SD,Adesso TV (720p),SEM_EPG,,
 61b790b985706b00072cb797,Adrenalina Pura TV Brazil,OK,Pluto TV Brasil,61b790b985706b00072cb797
 AgroCanal.br@SD,AgroCanal (720p),SEM_EPG,,
@@ -23,6 +21,7 @@ BandNews.br@SD,BandNews (720p),OK,EPG.pw Brasil,523314
 BemMaisTV.br@HD,Bem Mais TV (1080p),SEM_EPG,,
 5ff768b6a4c8b80008498610,BET Pluto TV BR,OK,Pluto TV Brasil,5ff768b6a4c8b80008498610
 666c9c60a7efd40008f552f0,BM&C News (720p),OK,Pluto TV Brasil,666c9c60a7efd40008f552f0
+BoasNovas.br@SD,Boas Novas (1080p),SEM_EPG,,
 62545c0b002f4b0007688b61,Bob Esponja Calca Quadrada (720p),OK,Pluto TV Brasil,62545c0b002f4b0007688b61
 Canal25Jundiai.br@SD,Canal 25 Jundiai (404p) [Not 24/7],SEM_EPG,,
 Canal38.br@SD,Canal 38 (720p),SEM_EPG,,
@@ -35,6 +34,7 @@ CanalMetropolitanodeNoticias.br@SD,Canal Metropolitano de Noticias,SEM_EPG,,
 CanalRural.br@SD,Canal Rural (720p),OK,EPG.pw Brasil,523340
 CanalSete.br@SD,Canal Sete (1080p),SEM_EPG,,
 CanalUOL.br@SD,Canal UOL (1080p),SEM_EPG,,
+CartoonNetworkLatinAmerica.us@Brazil,Cartoon Network Latin America Brazil (720p),SEM_EPG,,
 Catve2.br@SD,Catve2 (720p),SEM_EPG,,
 CatveFM.br@SD,Catve FM (720p) [Not 24/7],SEM_EPG,,
 CatveMasterTV.br@SD,Catve Master TV (720p) [Not 24/7],SEM_EPG,,
@@ -55,7 +55,7 @@ DemaisTV.br@SD,Demais TV (720p),SEM_EPG,,
 DespertarTV.br@HD,Despertar TV (720p),SEM_EPG,,
 638df93ae2f2a3000737c168,Detetives Medicos,OK,Pluto TV Brasil,638df93ae2f2a3000737c168
 61f1d27a189ed10007b7393e,Diff'rent Strokes Arnold,OK,Pluto TV Brasil,61f1d27a189ed10007b7393e
-DiscoveryKidsLatinAmerica.us@Brazil,Discovery Kids Latin America Brazil (720p),SEM_EPG,,
+DiscoveryWorld.us@Brazil,Discovery World Brazil (720p) [Geo-blocked],OK,EPG.pw Brasil,523272
 DreamWorksChannelLatinAmerica.us@Brazil,DreamWorks Channel Latin America Brazil (720p),SEM_EPG,,
 ElementalChannel.br@SD,Elemental Channel,SEM_EPG,,
 ElyTV.br@SD,ElyTV (360p),SEM_EPG,,
@@ -112,7 +112,6 @@ Nickelodeon.br@SD,Nickelodeon (Brazil) (480p),SEM_EPG,,
 NovaEraTV.br@SD,Nova Era TV (1080p) [Not 24/7],SEM_EPG,,
 NovoTempo.br@SD,Novo Tempo (720p),SEM_EPG,,
 NTV.br@SD,NTV (Brazil) (720p),SEM_EPG,,
-67f960c5441853fe50e7afc1,Numbers,OK,Pluto TV Brasil,67f960c5441853fe50e7afc1
 ODiaTV.br@SD,O Dia TV (450p),SEM_EPG,,
 61099df8cee03b00074b2ecf,O Encantador de Caes,OK,Pluto TV Brasil,61099df8cee03b00074b2ecf
 5f5c216df68f920007888315,O Reino Infantil,OK,Pluto TV Brasil,5f5c216df68f920007888315
@@ -211,10 +210,12 @@ STZTV.br@SD,STZ TV (1080p),SEM_EPG,,
 5fd1419a3b4f4b000773ba85,Tastemade Brasil (720p),OK,Pluto TV Brasil,5fd1419a3b4f4b000773ba85
 TCM10HD.br@SD,TCM 10 HD (1080p),SEM_EPG,,
 TELE6.bo@SD,TELE 6 (1080p),SEM_EPG,,
+TelecineAction.br@SD,Telecine Action (1080p),OK,EPG.pw Brasil,523346
 TerraViva.br@SD,Terra Viva (720p),SEM_EPG,,
 5f515ebac01c0f00080e8439,The Pet Collective Brazil (720p),OK,Pluto TV Brasil,5f515ebac01c0f00080e8439
 TimesBrasil.br@SD,Times Brasil (720p),SEM_EPG,,
 TLCLatinAmerica.us@Brazil,TLC Latin America Brazil (720p),SEM_EPG,,
+TNTLatinAmerica.us@Brazil,TNT Latin America Brazil (720p) [Geo-blocked],SEM_EPG,,
 5ff609de50ab210008025c1b,Tokusato,OK,Pluto TV Brasil,5ff609de50ab210008025c1b
 Tooncast.us@Brazil,Tooncast Brazil (720p),OK,EPG.pw Brasil,523281
 TooncastBrasil.br@SD,Tooncast Brasil,OK,EPG.pw Brasil,523281
@@ -227,7 +228,6 @@ TVAlternativa.br@SD,TV Alternativa (410p),SEM_EPG,,
 TVAparecida.br@SD,TV Aparecida (1080p) [Not 24/7],OK,EPG.pw Brasil,523345
 TVArapuan.br@SD,TV Arapuan (720p),SEM_EPG,,
 TVBrasil.br@SD,TV Brasil (720p),OK,EPG.pw Brasil,523339
-TVBrasilOeste.br@SD,TV Brasil Oeste (720p),SEM_EPG,,
 TVBRICSPortuguese.br@SD,TV BRICS Portuguese (1080p),SEM_EPG,,
 TVBrusque.br@SD,TV Brusque (720p),SEM_EPG,,
 TVCamara.br@SD,TV Camara (Brazil) (1080p),SEM_EPG,,
@@ -369,4 +369,11 @@ BRFernsehenSud.de,BR Süd Ⓖ,SEM_EPG,,
 63eba66da8b2270008436b10,World Poker Tour,OK,Pluto TV Brasil,63eba66da8b2270008436b10
 63988a50be012600070f5db3,Yu-Gi-Oh,OK,Pluto TV Brasil,63988a50be012600070f5db3
 66b3af48d2d50d00083d6936,Z Nation,OK,Pluto TV Brasil,66b3af48d2d50d00083d6936
-IN300085JT,News State BR JH,SEM_EPG,,
+BRBD1700017GB,3 Palavrinhas,SEM_EPG,,
+BR2400004DR,60 Dias Infiltrados na Prisão,SEM_EPG,,
+BR3000174N,Acelerados,SEM_EPG,,
+BRBB4100008DM,Adrenalina Pura TV,OK,Pluto TV Brasil,61b790b985706b00072cb797
+BR300028DV,Adrenalina Pura TV - Halloween,SEM_EPG,,
+BR28000026I,Amor de Aluguel by Noverama TV,OK,Pluto TV Brasil,6a565d9022790c74de2e98f6
+BR3600001SC,As Tartarugas Ninja,OK,Pluto TV Brasil,63dd5c904e83e700088fb68a
+BR30005210,Assombrações,OK,Pluto TV Brasil,620d1512c7986a0007220213
