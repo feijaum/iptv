@@ -26,7 +26,7 @@ Love Nature,LoveNature.br,Documentarios e Outros,Curated Free Docs FAST,https://
 1001 Noites (480p),1001Noites.br,Documentarios e Outros,iptv-org BR,https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8,OK,200/206
 1001 Noites (720p) [Not 24/7],1001Noites.br,Documentarios e Outros,iptv-org BR raw,https://cdn.jmvstream.com/w/LVW-8155/ngrp:LVW8155_41E1ciuCvO_all/playlist.m3u8,OFF,HTTP 404
 +MaisUm (720p),PlusMaisUm.br,Canais Abertos,iptv-org BR,https://stream.ichibansys.com:3230/hybrid/play.m3u8,OK,206/206
-A&E Latin America Brazil (720p),AELatinAmerica.us,Documentarios e Outros,iptv-org BR,http://79.127.238.228:14551,OK,200
+A&E Latin America Brazil (720p),AELatinAmerica.us,Documentarios e Outros,iptv-org BR,http://79.127.238.228:14551,OFF,URLError
 Adesso TV (720p),AdessoTV.br,Canais Abertos,iptv-org BR,https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8,OK,200/206
 Adrenalina Pura TV Brazil,61b790b985706b00072cb797,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/61b790b985706b00072cb797.m3u8,OK,200/206
 AgroBrasil TV (720p) [Not 24/7],AgroBrasilTV.br,Documentarios e Outros,iptv-org BR,http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8,OFF,URLError
@@ -54,7 +54,7 @@ Bem Mais TV (1080p),BemMaisTV.br,Documentarios e Outros,iptv-org BR,https://vide
 BET Pluto TV BR,5ff768b6a4c8b80008498610,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/5ff768b6a4c8b80008498610.m3u8,OK,200/206
 Blitstv,Blitstv.br,Documentarios e Outros,iptv-org BR,https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8,INCONCLUSIVO,geo/auth 403
 BM&C News (720p),666c9c60a7efd40008f552f0,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/666c9c60a7efd40008f552f0.m3u8,OK,200/206
-Boas Novas (1080p),BoasNovas.br,Documentarios e Outros,iptv-org BR,https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8,OFF,HTTP 404
+Boas Novas (1080p),BoasNovas.br,Documentarios e Outros,iptv-org BR,https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8,OK,200/206
 Bob Esponja Calca Quadrada (720p),62545c0b002f4b0007688b61,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/62545c0b002f4b0007688b61.m3u8,OK,200/206
 Cabo Frio TV (720p),CaboFrioTV.br,Documentarios e Outros,iptv-org BR,https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8,OFF,URLError
 Canal 25 Jundiai (404p) [Not 24/7],Canal25Jundiai.br,Documentarios e Outros,iptv-org BR,https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8,OK,206/206
@@ -78,8 +78,8 @@ Canal Saude,CanalSaude.br,Documentarios e Outros,iptv-org BR,https://eitv7.cdn.b
 Canal Saúde (720p) [Not 24/7],CanalSaude.br,Documentarios e Outros,iptv-org BR raw,https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8,OFF,HTTP 503
 Canal Sete (1080p),CanalSete.br,Canais Abertos,iptv-org BR,http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8,OK,206/206
 Canal UOL (1080p),CanalUOL.br,Canais Abertos,iptv-org BR,https://video24.mais.uol.com.br/live/6146.m3u8,OK,200/200
-Cartoon Network Latin America Brazil (720p),CartoonNetworkLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8,OFF,InvalidURL
-Cartoonito Latin America Brazil (720p),CartoonitoLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8,OFF,HTTP 400
+Cartoon Network Latin America Brazil (720p),CartoonNetworkLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8,OK,200/200
+Cartoonito Latin America Brazil (720p),CartoonitoLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8,OFF,InvalidURL
 Catve2 (720p),Catve2.br,Canais Abertos,iptv-org BR,https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8,OK,206/206
 Catve FM (720p) [Not 24/7],CatveFM.br,Canais Abertos,iptv-org BR,https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8,OK,206/206
 Catve Master TV (720p) [Not 24/7],CatveMasterTV.br,Canais Abertos,iptv-org BR,https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8,OK,206/206
@@ -109,8 +109,8 @@ Demais TV (720p),DemaisTV.br,Canais Abertos,iptv-org BR,https://stmv1.samcast.co
 Despertar TV (720p),DespertarTV.br,Documentarios e Outros,iptv-org BR,https://br.conectmy.com.br/DespertarTV/index.m3u8,OK,206/206
 Detetives Medicos,638df93ae2f2a3000737c168,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/638df93ae2f2a3000737c168.m3u8,OK,200/206
 Diff'rent Strokes Arnold,61f1d27a189ed10007b7393e,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/61f1d27a189ed10007b7393e.m3u8,OK,200/206
-Discovery Kids Latin America Brazil (720p),DiscoveryKidsLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8,OK,200/200
-Discovery World Brazil (720p) [Geo-blocked],DiscoveryWorld.us,Documentarios e Outros,iptv-org BR,http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8,INCONCLUSIVO,geo/auth 403
+Discovery Kids Latin America Brazil (720p),DiscoveryKidsLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8,OFF,InvalidURL
+Discovery World Brazil (720p) [Geo-blocked],DiscoveryWorld.us,Documentarios e Outros,iptv-org BR,http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8,OK,206/206
 DreamWorks Channel Latin America Brazil (720p),DreamWorksChannelLatinAmerica.us,Desenhos e Animes,iptv-org BR,https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8,OK,206/206
 Elemental Channel (1080p),ElementalChannel.br,Documentarios e Outros,iptv-org BR,https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8,OFF,URLError
 Elemental Channel,ElementalChannel.br,Documentarios e Outros,iptv-org BR raw,https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8,OK,206/206
@@ -280,7 +280,7 @@ Rede Gospel (1080p),RedeGospel.br,Documentarios e Outros,iptv-org BR raw,https:/
 Rede Gospel (720p),RedeGospel.br,Documentarios e Outros,iptv-org BR raw,http://45.177.114.115/REDE_GOSPEL/index.m3u8,OFF,URLError
 Rede Meio Norte (720p),RedeMeioNorte.br,Documentarios e Outros,iptv-org BR,https://maystreaming.cloudecast.com/redemeio/index.m3u8,OK,206/206
 Rede Minas (720p),RedeMinas.br,Documentarios e Outros,iptv-org BR,https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8,OK,206/206
-Rede Minas (1080p) [Not 24/7],RedeMinas.br,Documentarios e Outros,iptv-org BR raw,"https://v4-slbps-sambavideos.akamaized.net/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8",OFF,HTTP 504
+Rede Minas (1080p) [Not 24/7],RedeMinas.br,Documentarios e Outros,iptv-org BR raw,"https://v4-slbps-sambavideos.akamaized.net/live/3282,8114,ec4b5a296d97fa99bf990662f5b4f8e1;base64np;Mc8VDxqNjXKCAf8!/amlst:Mc_tFgfGiHOdQXPB/chunklist_.m3u8",OFF,HTTP 301
 Rede NGT (1080p),RedeNGT.br,Documentarios e Outros,iptv-org BR,https://isaocorp.cloudecast.com/ngt/index.m3u8,OK,206/206
 Rede RC (720p) [Not 24/7],RedeRC.br,Documentarios e Outros,iptv-org BR,http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8,OFF,URLError
 REDE SBC,REDESBC.br,Canais Abertos,iptv-org BR,https://video01.brascast.com/rede1250/rede1250/playlist.m3u8,OK,206/206
@@ -328,7 +328,7 @@ STZ TV (1080p),STZTV.br,Noticias,iptv-org BR,https://cdn.live.br1.jmvstream.com/
 Tastemade Brasil (720p),5fd1419a3b4f4b000773ba85,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/5fd1419a3b4f4b000773ba85.m3u8,OK,200/206
 TCM 10 HD (1080p),TCM10HD.br,Noticias,iptv-org BR,https://live.tcm10.com.br/tcm10hd/stream.m3u8,OK,206/206
 TELE 6 (1080p),TELE6.bo,Canais Abertos,iptv-org BR,https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8,OK,206/206
-Telecine Action (1080p),TelecineAction.br,Filmes e Series,iptv-org BR,http://46.151.196.223:14326,OFF,URLError
+Telecine Action (1080p),TelecineAction.br,Filmes e Series,iptv-org BR,http://46.151.196.223:14326,OK,200
 Telecine Cult,TelecineCult.br,Filmes e Series,iptv-org BR,http://45.185.15.154:9080/stream/64/index.m3u8,OK,206/206
 Telecine Fun,TelecineFun.br,Filmes e Series,iptv-org BR,http://45.185.15.154:9080/stream/63/index.m3u8,OK,206/206
 Telecine Premium,TelecinePremium.br,Filmes e Series,iptv-org BR,http://45.185.15.154:9080/stream/28/index.m3u8,OK,206/206
@@ -340,7 +340,7 @@ The Pet Collective Brazil (720p),5f515ebac01c0f00080e8439,Pluto TV,iptv-org BR,h
 TikTok Radio Brasil (1080p),TikTokRadioBrasil.br,Musica,iptv-org BR,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529,OFF,HTTP 400
 Times Brasil (720p),TimesBrasil.br,Noticias,iptv-org BR,https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8,OK,200/206
 TLC Latin America Brazil (720p),TLCLatinAmerica.us,Documentarios e Outros,iptv-org BR,http://79.127.238.228:14433,OK,200
-TNT Latin America Brazil (720p) [Geo-blocked],TNTLatinAmerica.us,Documentarios e Outros,iptv-org BR,http://15.204.246.24:8080/TNTHD/index.m3u8,INCONCLUSIVO,geo/auth 403
+TNT Latin America Brazil (720p) [Geo-blocked],TNTLatinAmerica.us,Documentarios e Outros,iptv-org BR,http://15.204.246.24:8080/TNTHD/index.m3u8,OK,206/206
 Tokusato,5ff609de50ab210008025c1b,Pluto TV,iptv-org BR,https://iptv.jvleite7.workers.dev/pluto/5ff609de50ab210008025c1b.m3u8,OK,200/206
 Tooncast Brazil (720p),Tooncast.us,Desenhos e Animes,iptv-org BR,http://170.83.16.50/TOONCAST/index.m3u8,OK,206/206
 Tooncast Brasil,TooncastBrasil.br,Desenhos e Animes,iptv-org BR,https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8,OK,206/206
@@ -433,7 +433,7 @@ TV Senado (720p),TVSenado.br,Documentarios e Outros,iptv-org BR raw,http://186.2
 TV Series (480p),TVSeries.br,Filmes e Series,iptv-org BR,https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8,OK,206/206
 TV Terceiro Anjo (360p),TVTerceiroAnjo.br,Documentarios e Outros,iptv-org BR,https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8,OK,200/206
 TV UFOP (1080p),TVUFOP.br,Canais Abertos,iptv-org BR,https://app.tvufop.com.br/hls/tvufop.m3u8,OK,206/206
-TV Universal (480p),TVUniversal.br,Documentarios e Outros,iptv-org BR,https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8,OK,200/206
+TV Universal (480p),TVUniversal.br,Documentarios e Outros,iptv-org BR,https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8,OK,200/200
 TV Vicosa (480p),TVVicosa.br,Documentarios e Outros,iptv-org BR,http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8,OK,206/206
 TV Vila Real (720p),TVVilaReal.br,Documentarios e Outros,iptv-org BR,https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8,OK,200/206
 TV Zoom (720p),TVZoom.br,Documentarios e Outros,iptv-org BR,https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8,OK,200/206
@@ -557,11 +557,172 @@ UFC,69a20556814d27f4ae630a92,Pluto TV,Pluto BR Buddy,https://iptv.jvleite7.worke
 World Poker Tour,63eba66da8b2270008436b10,Pluto TV,Pluto BR Buddy,https://iptv.jvleite7.workers.dev/pluto/63eba66da8b2270008436b10.m3u8,OK,200/206
 Yu-Gi-Oh,63988a50be012600070f5db3,Pluto TV,Pluto BR Buddy,https://iptv.jvleite7.workers.dev/pluto/63988a50be012600070f5db3.m3u8,OK,200/206
 Z Nation,66b3af48d2d50d00083d6936,Pluto TV,Pluto BR Buddy,https://iptv.jvleite7.workers.dev/pluto/66b3af48d2d50d00083d6936.m3u8,OK,200/206
-News State BR JH,IN300085JT,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-IN300085JT,OK,200/200
-Euronews Portuguese,647f8d22a2fc3fadb4721685-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
-Euronews Portuguese,64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
-Euronews Portuguese,697140a85d851f5e69414688-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
-Euronews Portuguese,5e20b730f2f8d5003d739db7-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
-Euronews Portuguese,608049aefa2b8ae93c2c3a63-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
-Euronews Portuguese,643054b1fc3be59477853717-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
-Euronews Portuguese,6430aa45fc3be5947780904e-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6245cd154f27f4e9c76d67e9/?X-Plex-Token=zxjqZXEMi3ghz6yZNpAB,OFF,HTTP 404
+3 Palavrinhas,BRBD1700017GB,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700017GB,OK,200/200
+60 Dias Infiltrados na Prisão,BR2400004DR,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2400004DR,OK,200/200
+Acelerados,BR3000174N,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3000174N,OK,200/200
+Adrenalina Pura TV,BRBB4100008DM,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB4100008DM,OK,200/200
+Adrenalina Pura TV - Halloween,BR300028DV,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300028DV,OK,200/200
+Amor de Aluguel by Noverama TV,BR28000026I,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR28000026I,OK,200/200
+As Tartarugas Ninja,BR3600001SC,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3600001SC,OK,200/200
+Assombrações,BR30005210,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR30005210,OK,200/200
+BABY SHARK TV,BRBD11000070N,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD11000070N,OFF,HTTP 502
+BandNews FM,BR2500002VL,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2500002VL,OK,200/200
+Barça 24H,BR1000025AQ,Esportes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1000025AQ,OFF,HTTP 502
+Bloomberg TV,BRBA3800026BC,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800026BC,OK,200/200
+BM&C News,BR300014V1,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300014V1,OK,200/200
+Bob Esponja Calça Quadrada,BRBA38000869J,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38000869J,OK,200/200
+Booh!,BRBC2200016SU,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200016SU,OK,200/200
+Boruto: Naruto Next Generations,BR3600002A2,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3600002A2,OFF,HTTP 502
+BR IN TV,BRBA38001078K,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38001078K,OFF,HTTP 502
+Breaking Bad,BR800001V6,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR800001V6,OFF,HTTP 502
+Breaking News by LeadStory,BRBD1700007UO,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700007UO,OK,200/200
+Canal do Artesanato,BR3000037QA,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3000037QA,OFF,HTTP 502
+Canal GOAT,BR300032HJ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300032HJ,OFF,HTTP 502
+Canal Like+,BRBD1100008DC,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1100008DC,OFF,HTTP 502
+Canal Rural,BRBA3800006NM,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800006NM,OFF,HTTP 502
+Canal UOL,BRBB4100007EN,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB4100007EN,OFF,HTTP 502
+Car City Adventures,BR300002RF,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300002RF,OFF,HTTP 502
+Caras+,BR300023AN,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300023AN,OFF,HTTP 502
+CazéTV,BRBD170001418,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD170001418,OFF,HTTP 502
+Christmas Vibes,BR4700001PS,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4700001PS,OFF,HTTP 502
+CiND!E Lite,BRBB4100003FF,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB4100003FF,OFF,HTTP 502
+Cine Família,BRBA3800105JZ,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800105JZ,OFF,HTTP 502
+Cine Pipoca,BR300031CU,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300031CU,OFF,HTTP 502
+Cine Pipoca de Natal,BR3800004JP,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3800004JP,OFF,HTTP 502
+CJ ENM K-POP,BR39000016B,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR39000016B,OFF,HTTP 502
+Clube Do Terror,BR2900004RB,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2900004RB,OFF,HTTP 502
+CNN Brasil,BRBC2200017V3,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200017V3,OFF,HTTP 502
+CNN Brasil Money,BR300021IX,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300021IX,OFF,HTTP 502
+Cozy Vibes,BR3300001KQ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3300001KQ,OFF,HTTP 502
+Cultne.tv,BRBD1700002WA,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700002WA,OFF,HTTP 502
+Death Note,BR360001314,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR360001314,OFF,HTTP 502
+Demand Africa,BRBA3800010JF,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800010JF,OFF,HTTP 502
+Desimpedidos,BR300018TC,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300018TC,OFF,HTTP 502
+DiaTV,BR30000438,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR30000438,OFF,HTTP 502
+DPA Fast,BRBD1700008A3,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700008A3,OFF,HTTP 502
+ELEVN,BR25000015E,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR25000015E,OFF,HTTP 502
+Euronews Português,BRBA38000489R,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38000489R,OFF,HTTP 502
+FailArmy,BRBA3800028FL,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800028FL,OFF,HTTP 502
+Fatos Desconhecidos,BR300003670,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300003670,OFF,HTTP 502
+FIFA+,BRBA38000392T,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38000392T,OFF,HTTP 502
+Film Plus TV,BR3200001JS,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3200001JS,OFF,HTTP 502
+Filmelier TV,BRBD1700016P8,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700016P8,OFF,HTTP 502
+Filmelier TV Esperança,BR1500007XP,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500007XP,OFF,HTTP 502
+Filmelier TV Vida Real,BR1500008V4,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500008V4,OFF,HTTP 502
+Fireplace Vibes,BR1300003S3,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1300003S3,OFF,HTTP 502
+FUEL TV,BRBA3800024FI,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800024FI,OFF,HTTP 502
+GE TV,BRBC2200009Y8,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200009Y8,OFF,HTTP 502
+GPTV,BR700001D3,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR700001D3,OFF,HTTP 502
+Grjngo - Filmes de Faroeste,BRBC2200013NO,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200013NO,OFF,HTTP 502
+Heartland,BR1500011VP,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500011VP,OFF,HTTP 502
+Homeful,BRBD1700003H3,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700003H3,OFF,HTTP 502
+Hunter x Hunter,BR300051KB,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300051KB,OFF,HTTP 502
+Ideias Incríveis,BRBD17000110P,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD17000110P,OFF,HTTP 502
+Inspetor Bugiganga,BR3600003RR,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3600003RR,OFF,HTTP 502
+Jovem Pan,BRBC220000471,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC220000471,OFF,HTTP 502
+Just for Laughs Gags,BRBA3800040O4,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800040O4,OFF,HTTP 502
+Kenan & Kel,BR36000040Y,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR36000040Y,OFF,HTTP 502
+Letterman TV,BR4500001BX,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4500001BX,OFF,HTTP 502
+Link TV,BR49000016S,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR49000016S,OFF,HTTP 502
+Love Nature,BRBA3800056HW,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800056HW,OFF,HTTP 502
+Malhação Fast,BRBD1700009UV,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700009UV,OFF,HTTP 502
+Manual do Mundo,BR30003397,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR30003397,OFF,HTTP 502
+Mark Rober TV,BR1300002DZ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1300002DZ,OFF,HTTP 502
+MasterChef Brasil,BRBC2200001A2,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200001A2,OFF,HTTP 502
+Metrópoles,BR1700026AA,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1700026AA,OFF,HTTP 502
+Moranguinho,BR3000294T,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3000294T,OFF,HTTP 502
+MovieSphere,BRBA3800023SD,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800023SD,OFF,HTTP 502
+Mr. Bean,BR1500002LS,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500002LS,OFF,HTTP 502
+Mr. Bean - Animação,BR300007HV,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300007HV,OFF,HTTP 502
+MTV Catfish,BR36000058H,Musica,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR36000058H,OFF,HTTP 502
+MTV Jovens e Mães,BR36000076V,Musica,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR36000076V,OFF,HTTP 502
+MyTime Movie Network,BRBA380000775,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA380000775,OFF,HTTP 502
+Naruto,BRBA3800085M9,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800085M9,OFF,HTTP 502
+NBC News NOW,BRBA3800058HC,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800058HC,OFF,HTTP 502
+Negócio Fechado,BR150000143,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR150000143,OFF,HTTP 502
+Netmovies,BRBA3800103K5,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800103K5,OFF,HTTP 502
+NEW KPOP,BR1000001EN,Musica,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1000001EN,OFF,HTTP 502
+News State BR JH,IN300085JT,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-IN300085JT,OFF,HTTP 502
+Nickelodeon iCarly,BRBA380008995,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA380008995,OFF,HTTP 502
+Novelíssima,BRBB4100006E9,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB4100006E9,OFF,HTTP 502
+NSports,BR3800001SY,Esportes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3800001SY,OFF,HTTP 502
+O Homem que Veio do Céu,BR2900001B7,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2900001B7,OFF,HTTP 502
+O Reino Infantil,BR300030QT,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300030QT,OFF,HTTP 502
+Ocean Vibes,BR1300001V9,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1300001V9,OFF,HTTP 502
+Oeste TV,BR51000018S,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR51000018S,OFF,HTTP 502
+Omelete TV,BR5000001KY,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR5000001KY,OFF,HTTP 502
+One Piece,BR36000095A,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR36000095A,OFF,HTTP 502
+Os Padrinhos Mágicos,BR3600010M0,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3600010M0,OFF,HTTP 502
+People Are Awesome,BRBA3800030FM,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800030FM,OFF,HTTP 502
+Pequenas Grandes Mulheres: LA,BR2400003W1,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2400003W1,OFF,HTTP 502
+PlayTV,BR4100003V0,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4100003V0,OFF,HTTP 502
+Pluto TV Anime,BRBA3800082BT,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800082BT,OFF,HTTP 502
+Podpah,BR1200032SW,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1200032SW,OFF,HTTP 502
+Pokémon,BR36000113P,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR36000113P,OFF,HTTP 502
+PORTATV,BR1500004LR,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500004LR,OFF,HTTP 502
+Qello Concerts By Stingray,BRBA3800059D7,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800059D7,OFF,HTTP 502
+Qwest TV,BRBA3800025VY,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800025VY,OFF,HTTP 502
+RACER Brasil,BRBD170001855,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD170001855,OFF,HTTP 502
+Real Madrid TV,BR2400002YJ,Esportes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2400002YJ,OFF,HTTP 502
+Receitas Fast,BRBC2200008YG,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200008YG,OFF,HTTP 502
+Record News,BRBA3800108Z9,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800108Z9,OFF,HTTP 502
+Red Bull TV,BR300025F5,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300025F5,OFF,HTTP 502
+REDEVIDA,BR4100001WT,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4100001WT,OFF,HTTP 502
+Reis,BRBC2200010BW,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200010BW,OFF,HTTP 502
+Rookie Blue,BRBC3000018E,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC3000018E,OFF,HTTP 502
+Royalworld - Nobreza e Dinastias,BR300015NQ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300015NQ,OFF,HTTP 502
+Runtime,BRBA3800110BF,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800110BF,OFF,HTTP 502
+Runtime Ação,BRBD11000026U,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD11000026U,OFF,HTTP 502
+Salon Line,BR2900002TW,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2900002TW,OFF,HTTP 502
+SATO +,BRBC2200012RS,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC2200012RS,OFF,HTTP 502
+SBT News,BR4800001LD,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4800001LD,OFF,HTTP 502
+SFT Combat,BR300003BW,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300003BW,OFF,HTTP 502
+Shark Tank Brasil,BR2600003MQ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2600003MQ,OFF,HTTP 502
+Smithsonian Channel Pluto TV,BRBA3800088TQ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800088TQ,OFF,HTTP 502
+SMTOWN,BR1400002X1,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1400002X1,OFF,HTTP 502
+Sobrevivi,BR1500006HL,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500006HL,OFF,HTTP 502
+Sonic,BR3600012KF,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3600012KF,OFF,HTTP 502
+Sony One Emoções,BR260000251,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR260000251,OFF,HTTP 502
+Space Live,BR4400003J1,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4400003J1,OFF,HTTP 502
+SparkTV,BRBB410001156,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB410001156,OFF,HTTP 502
+SportyNet,BR3400001WY,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3400001WY,OFF,HTTP 502
+Stingray Classica,BRBA380006050,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA380006050,OFF,HTTP 502
+Stingray Naturescape,BRBA3800051PV,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800051PV,OFF,HTTP 502
+Tastemade,BR30001328,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR30001328,OFF,HTTP 502
+Tastemade Casa,BR1500009CU,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500009CU,OFF,HTTP 502
+Tastemade Viagem,BR1500010UJ,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500010UJ,OFF,HTTP 502
+Tennis TV,BRBA3800021UM,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800021UM,OFF,HTTP 502
+The Chosen,BR500004BN,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR500004BN,OFF,HTTP 502
+The Pet Collective,BRBA38000292T,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38000292T,OFF,HTTP 502
+The Walking Dead by AMC,BR2800001SS,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2800001SS,OFF,HTTP 502
+Times Brasil CNBC,BR300027AO,Noticias,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300027AO,OFF,HTTP 502
+Todo Mundo Odeia o Chris,BR3100001V1,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR3100001V1,OFF,HTTP 502
+Toon Goggles,BRBB410000100,Desenhos e Animes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB410000100,OFF,HTTP 502
+Topa ou Não Topa EUA,BR1500005J6,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1500005J6,OFF,HTTP 502
+Trace Brasil,BRBB4100009N6,Musica,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB4100009N6,OFF,HTTP 502
+Travel Plus,BR300012TX,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300012TX,OFF,HTTP 502
+Turma da Mônica,BRBB4100010AM,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBB4100010AM,OFF,HTTP 502
+TV Aparecida,BRBD1700001C9,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700001C9,OFF,HTTP 502
+TV Cultura Fast,BRBD170001372,Canais Abertos,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD170001372,OFF,HTTP 502
+TV Flow,BR1400001GC,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR1400001GC,OFF,HTTP 502
+TVT,BR9000017O,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR9000017O,OFF,HTTP 502
+Ubisoft TV Brasil,BRBA38001065E,Canais Abertos,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38001065E,OFF,HTTP 502
+UFC,BR2900005DJ,Esportes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2900005DJ,OFF,HTTP 502
+Veja+,BR18000024H,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR18000024H,OFF,HTTP 502
+WeatherSpy,BRBA3800050Q0,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA3800050Q0,OFF,HTTP 502
+Wedotv Amor Pele Selvagem,BRBC300002QR,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBC300002QR,OFF,HTTP 502
+Western Bound Português,BR4300001TT,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR4300001TT,OFF,HTTP 502
+WhE Play,BR300005IE,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR300005IE,OFF,HTTP 502
+WildEarth,BRBD1100010LS,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1100010LS,OFF,HTTP 502
+Woohoo Surf,BRBD1700004PR,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700004PR,OFF,HTTP 502
+World Poker Tour em Português,BRBD1700019LH,Esportes,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBD1700019LH,OFF,HTTP 502
+XSports,BR2300001P5,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2300001P5,OFF,HTTP 502
+Z Nation,BR2900003AM,Filmes e Series,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BR2900003AM,OFF,HTTP 502
+ZENLife By Stingray,BRBA38000615P,Documentarios e Outros,Samsung TV Plus,https://iptv.jvleite7.workers.dev/fast?u=https%3A%2F%2Fjmp2.uk%2Fstvp-BRBA38000615P,OFF,HTTP 502
+Euronews Portuguese,647f8d22a2fc3fadb4721685-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
+Euronews Portuguese,64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
+Euronews Portuguese,697140a85d851f5e69414688-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
+Euronews Portuguese,5e20b730f2f8d5003d739db7-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
+Euronews Portuguese,608049aefa2b8ae93c2c3a63-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
+Euronews Portuguese,643054b1fc3be59477853717-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
+Euronews Portuguese,6430aa45fc3be5947780904e-6245cd154f27f4e9c76d67e9,Documentarios e Outros,Plex FAST,https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6245cd154f27f4e9c76d67e9/?X-Plex-Token=vxsRN_3wD2ziKQvBQ5Vk,OFF,HTTP 404
